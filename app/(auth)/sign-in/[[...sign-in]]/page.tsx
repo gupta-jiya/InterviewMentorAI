@@ -31,7 +31,7 @@ export default function Page() {
               features.
             </p>
             <p className='mb-4 text-3xl font-semibold'>Jiya Gupta</p>
-            <p className=''>Founder, InterviewSimulator AI</p>
+            <p className=''>Founder, InterviewMentor AI</p>
             <p className='mb-7 text-sm opacity-70'>Online AI Interview</p>
           </div>
           <img

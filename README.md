@@ -1,4 +1,4 @@
-# InterviewSimulator AI
+# InterviewMentor AI
 
 A comprehensive AI-powered interview preparation platform that helps users practice and perfect their interview skills using advanced AI technology. The application provides personalized interview questions based on user resumes, voice-to-text capabilities, and real-time feedback.
 
@@ -45,7 +45,7 @@ A comprehensive AI-powered interview preparation platform that helps users pract
 ## 📁 Project Structure
 
 ```
-InterviewSimulator AI/
+InterviewMentor AI/
 ├── app/                          # Next.js App Router
 │   ├── (auth)/                  # Authentication routes
 │   ├── (root)/                  # Main application routes
@@ -81,7 +81,7 @@ InterviewSimulator AI/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/jiyagupta/InterviewSimulator.AI.git
+   git clone https://github.com/gupta-jiya/InterviewMentorAI.git
    cd InterviewSimulator.AI
    ```
 
@@ -257,7 +257,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 If you encounter any issues or have questions:
 
-1. Check the [Issues](https://github.com/jiyagupta/InterviewSimulator.AI/issues) page
+1. Check the [Issues](https://github.com/gupta-jiya/InterviewMentorAI/issues) page
 2. Create a new issue with detailed description
 3. Include error logs and steps to reproduce
 
